@@ -1,0 +1,58 @@
+{
+  "id": "LAB02 GIT CLONE",
+  "guid": "57276750-1a11-4479-b054-5431a66c5b1b",
+  "lastId": 1,
+  "createdOn": "2025-09-27T00:07:28.239Z",
+  "createdBy": {
+    "name": "T00699412",
+    "email": "t00699412@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "lastChangedOn": "2025-09-27T00:07:28.784Z",
+  "lastChangedBy": {
+    "name": "T00699412",
+    "email": "t00699412@mytru.ca",
+    "company": "Thompson Rivers University"
+  },
+  "data": [
+    {
+      "id": "1",
+      "guid": "3aab893f-b1b9-4506-a221-c2c8d75e02a5",
+      "history": [
+        {
+          "affectedNodeId": "#",
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00699412@mytru.ca",
+            "name": "T00699412"
+          },
+          "changedOn": "2025-09-27T00:07:28.784Z",
+          "docId": "LAB02 GIT CLONE",
+          "structureAction": "Create"
+        }
+      ]
+    }
+  ],
+  "attributes": {
+  },
+  "templateColumns": {
+  },
+  "views": {
+    "Primary": {
+      "columns": [
+        {
+          "columnId": "id",
+          "width": 65
+        },
+        {
+          "columnId": "description",
+          "width": 500
+        }
+      ],
+      "default": true
+    }
+  },
+  "metadata": {
+    "format": "2.20"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "LAB02 GIT CLONE",
+  "documents": [
+    "LAB02 GIT CLONE.json"
+  ],
+  "traceability": {
+    "reference": {
+      "name": "Reference",
+      "source": "References",
+      "target": "Referenced by"
+    }
+  },
+  "metadata": {
+    "format": "2.20",
+    "saveHistory": true
+  }
+}
